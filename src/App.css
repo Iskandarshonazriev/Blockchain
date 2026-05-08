@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body{
+  background:
+    radial-gradient(circle at left, rgba(255,0,255,0.15), transparent 25%),
+    radial-gradient(circle at right, rgba(120,0,255,0.12), transparent 25%),
+    linear-gradient(180deg,#12051d,#0b0117,#14051f);
+}
+.text{
+background:
+    radial-gradient(circle at left, rgba(255,0,255,0.15), transparent 25%),
+    radial-gradient(circle at right, rgba(120,0,255,0.12), transparent 25%),
+    linear-gradient(180deg,#12051d,#221236,#14051f);
+
+}
+
+.text1{
+  font-size: 25px;
+  font-weight: bold;
+
+  background: linear-gradient(90deg, #FFFFFF, #F81DFB);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
